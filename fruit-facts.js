@@ -70,6 +70,24 @@ const FRUIT_FACTS = {
       "Contains anti-inflammatory compounds"
     ],
     season: "Peak season from March to July"
+  },
+  potato: {
+    nutrition: {
+      calories: "161 kcal",
+      fiber: "2.1g",
+      potassium: "620mg"
+    },
+    facts: [
+      "Potatoes were the first vegetable grown in space in 1995",
+      "There are over 4,000 varieties of potatoes worldwide",
+      "The potato was introduced to Europe from South America in the 16th century"
+    ],
+    benefits: [
+      "Great source of potassium and vitamin C",
+      "Provides sustained energy",
+      "Contains antioxidants and fiber"
+    ],
+    season: "Available year-round, harvested August to October"
   }
 };
 
