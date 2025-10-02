@@ -52,6 +52,24 @@ const FRUIT_FACTS = {
       "Supports skin health"
     ],
     season: "Peak season from November to March"
+  },
+  pineapple: {
+    nutrition: {
+      calories: "82 kcal",
+      fiber: "2.3g",
+      vitamin_c: "79% DV"
+    },
+    facts: [
+      "Pineapples take about 18-20 months to grow fully",
+      "They're technically a cluster of individual fruits fused together",
+      "The word 'pineapple' comes from European explorers who thought it looked like a pinecone"
+    ],
+    benefits: [
+      "Rich in enzymes that aid digestion",
+      "High in vitamin C and manganese",
+      "Contains anti-inflammatory compounds"
+    ],
+    season: "Peak season from March to July"
   }
 };
 
